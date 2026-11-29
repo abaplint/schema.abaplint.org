@@ -372,6 +372,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "definitions_in_module": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "definitions_top": {
       "exclude": [],
       "severity": "Error"
