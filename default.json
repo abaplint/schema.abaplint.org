@@ -1447,7 +1447,8 @@
     },
     "sort_empty_key": {
       "exclude": [],
-      "severity": "Error"
+      "severity": "Error",
+      "tableKeyAccess": true
     },
     "sort_required": {
       "exclude": [],
