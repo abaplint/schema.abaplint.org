@@ -483,6 +483,11 @@
       "exclude": [],
       "severity": "Error"
     },
+    "forbidden_addition": {
+      "exclude": [],
+      "severity": "Error",
+      "additions": []
+    },
     "forbidden_identifier": {
       "exclude": [],
       "severity": "Error",
