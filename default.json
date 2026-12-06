@@ -516,6 +516,11 @@
       "severity": "Error",
       "statements": []
     },
+    "forbidden_types": {
+      "exclude": [],
+      "severity": "Error",
+      "check": []
+    },
     "forbidden_void_type": {
       "exclude": [],
       "severity": "Error",
