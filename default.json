@@ -97,7 +97,8 @@
     "allowed_object_types": {
       "exclude": [],
       "severity": "Error",
-      "allowed": []
+      "allowed": [],
+      "allowedNames": {}
     },
     "ambiguous_statement": {
       "exclude": [],
