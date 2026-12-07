@@ -3728,7 +3728,7 @@
                   "type": "boolean"
                 }
               ],
-              "description": "Finds inline declarations whose value is a generically typed parameter or field symbol\nTags: Quickfix\nhttps://rules.abaplint.org/inline_generic_source"
+              "description": "Finds inline declarations and CONV # whose type the compiler fixes from a generic type\nTags: Quickfix\nhttps://rules.abaplint.org/inline_generic_source"
             },
             "inline_packed_computation": {
               "anyOf": [
@@ -6467,7 +6467,7 @@
                   "type": "boolean"
                 }
               ],
-              "description": "Finds inline declarations whose value is a generically typed parameter or field symbol\nTags: Quickfix\nhttps://rules.abaplint.org/inline_generic_source"
+              "description": "Finds inline declarations and CONV # whose type the compiler fixes from a generic type\nTags: Quickfix\nhttps://rules.abaplint.org/inline_generic_source"
             },
             "inline_packed_computation": {
               "anyOf": [
