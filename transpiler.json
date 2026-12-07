@@ -213,6 +213,10 @@
               "description": "insert into SEOSUBCOTX, skips if equals false",
               "type": "boolean"
             },
+            "sicf": {
+              "description": "insert the ICF service tree of the SICF objects into ICFSERVICE, ICFSERVLOC, ICFHANDLER and ICFDOCU, the tables of express-icf-shim, skips if equals false",
+              "type": "boolean"
+            },
             "tadir": {
               "description": "insert into TADIR, skips if equals false",
               "type": "boolean"
