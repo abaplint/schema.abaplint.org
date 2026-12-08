@@ -1049,6 +1049,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "modify_key_only_table": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "modify_only_own_db_tables": {
       "exclude": [],
       "severity": "Error",
