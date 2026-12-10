@@ -917,6 +917,10 @@
       "severity": "Error",
       "allow": []
     },
+    "invalid_date_literal": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "invalid_table_index": {
       "exclude": [],
       "severity": "Error"
