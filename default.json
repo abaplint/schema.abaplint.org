@@ -1594,6 +1594,10 @@
       "maxIssuesPerFile": 10,
       "ignoreExceptions": true
     },
+    "unnecessary_continue": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "unnecessary_copy": {
       "exclude": [],
       "severity": "Error"
