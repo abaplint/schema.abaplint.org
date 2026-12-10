@@ -992,7 +992,8 @@
       "severity": "Error",
       "nestedLoop": true,
       "intoFieldSymbol": true,
-      "usedAfterLoop": true
+      "usedAfterLoop": true,
+      "reassignedInLoop": true
     },
     "macro_naming": {
       "exclude": [],
