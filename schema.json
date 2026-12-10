@@ -10974,7 +10974,7 @@
           "default": true
         },
         "regex": {
-          "description": "Check for POSIX REGEX usage",
+          "description": "Check for POSIX REGEX usage: FIND/REPLACE REGEX, the posix methods of cl_abap_regex and cl_abap_matcher, and regex = of the built-in string functions",
           "type": "boolean",
           "default": true
         },
