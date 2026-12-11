@@ -967,6 +967,10 @@
       "severity": "Error",
       "ignoreExceptions": true
     },
+    "literal_exceeds_target": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "local_class_naming": {
       "exclude": [],
       "severity": "Error",
