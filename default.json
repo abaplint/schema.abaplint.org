@@ -413,6 +413,32 @@
       "severity": "Error",
       "tableExpressionNotFound": "RAISE EXCEPTION TYPE cx_sy_itab_line_not_found."
     },
+    "downport_unavailable": {
+      "exclude": [],
+      "severity": "Error",
+      "objectTypes": [
+        "BDEF",
+        "DCLS",
+        "DDLS",
+        "DDLX",
+        "DRTY",
+        "G4BA",
+        "HTTP",
+        "SAMC",
+        "SAPC",
+        "SIA6",
+        "SRVB",
+        "SRVD"
+      ],
+      "classes": [
+        "^cl_abap_behavior_",
+        "^xco_",
+        "^cl_apc_",
+        "^if_apc_",
+        "^cl_web_http_client_manager$",
+        "^(cl|cx|if)_aic_"
+      ]
+    },
     "dynamic_where_empty": {
       "exclude": [],
       "severity": "Error",
