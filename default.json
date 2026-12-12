@@ -1574,6 +1574,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "sy_tabix_after_read": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "tabl_enhancement_category": {
       "exclude": [],
       "severity": "Error"
