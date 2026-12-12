@@ -861,6 +861,10 @@
         }
       ]
     },
+    "function_parameter_type": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "functional_writing": {
       "exclude": [],
       "severity": "Error",
