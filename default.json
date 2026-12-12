@@ -567,7 +567,8 @@
     },
     "fully_type_itabs": {
       "exclude": [],
-      "severity": "Error"
+      "severity": "Error",
+      "ignoreLocalVariables": false
     },
     "function_module_parameter_names": {
       "exclude": [],
