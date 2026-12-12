@@ -564,7 +564,8 @@
     "fully_type_constants": {
       "exclude": [],
       "severity": "Error",
-      "checkData": true
+      "checkData": true,
+      "checkTypes": true
     },
     "fully_type_itabs": {
       "exclude": [],
