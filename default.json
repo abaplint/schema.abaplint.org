@@ -252,6 +252,7 @@
       "authorityCheck": true,
       "selectSingle": true,
       "selectTable": true,
+      "allowSelectAtMethodEnd": false,
       "updateDatabase": true,
       "insertDatabase": true,
       "modifyDatabase": true,
