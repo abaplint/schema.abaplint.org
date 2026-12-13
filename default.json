@@ -1737,6 +1737,10 @@
       "textAndTranslationLengthSeverity": "Error",
       "dataElementSeverity": "Error",
       "transparentTableSeverity": "Error"
+    },
+    "xml_indentation": {
+      "exclude": [],
+      "severity": "Error"
     }
   }
 }
