@@ -1406,7 +1406,8 @@
     "prefix_is_current_class": {
       "exclude": [],
       "severity": "Error",
-      "omitMeInstanceCalls": true
+      "omitMeInstanceCalls": true,
+      "keepStaticCallsInInstanceMethods": false
     },
     "range_row_values": {
       "exclude": [],
