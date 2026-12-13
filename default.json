@@ -912,6 +912,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "importing_reference_escapes": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "in_statement_indentation": {
       "exclude": [],
       "severity": "Error",
