@@ -43,7 +43,8 @@
       "checkLocal": false,
       "classDefinition": false,
       "interfaceDefinition": false,
-      "ignoreTestClasses": true
+      "ignoreTestClasses": true,
+      "ignoreConstructors": false
     },
     "abapdoc_empty": {
       "exclude": [],
