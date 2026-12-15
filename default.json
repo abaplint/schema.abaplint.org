@@ -1616,6 +1616,10 @@
       "severity": "Error",
       "pattern": "^TY_.+$"
     },
+    "uncatchable_duplicate_key": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "uncaught_exception": {
       "exclude": [],
       "severity": "Error",
