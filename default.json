@@ -1022,7 +1022,8 @@
     "local_testclass_consistency": {
       "exclude": [],
       "severity": "Error",
-      "checkTestMethods": false
+      "checkTestMethods": false,
+      "checkFixtureMethods": true
     },
     "local_variable_names": {
       "exclude": [],

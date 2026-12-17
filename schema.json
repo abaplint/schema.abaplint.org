@@ -10009,6 +10009,11 @@
     "LocalTestclassConsistencyConf": {
       "additionalProperties": false,
       "properties": {
+        "checkFixtureMethods": {
+          "description": "Reports ABAP Unit fixture methods declared FOR TESTING",
+          "type": "boolean",
+          "default": true
+        },
         "checkTestMethods": {
           "description": "Checks that a local test class with DURATION or RISK LEVEL, which is not ABSTRACT, has a method FOR TESTING, own or inherited from a local superclass. Off by default, as a test double or helper class that carries DURATION or RISK LEVEL is reported too",
           "type": "boolean",
@@ -10029,7 +10034,8 @@
         }
       },
       "required": [
-        "checkTestMethods"
+        "checkTestMethods",
+        "checkFixtureMethods"
       ],
       "type": "object"
     },
