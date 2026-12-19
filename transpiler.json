@@ -158,6 +158,10 @@
           "description": "adds filenames as comments in the output js",
           "type": "boolean"
         },
+        "errorOnUnsupportedObjectType": {
+          "description": "fail when an object type has no transpiler support, instead of warning and skipping it",
+          "type": "boolean"
+        },
         "ignoreSourceMap": {
           "description": "ignore source map",
           "type": "boolean"
