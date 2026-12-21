@@ -441,6 +441,11 @@
         "^(cl|cx|if)_aic_"
       ]
     },
+    "dynamic_name_exists": {
+      "exclude": [],
+      "severity": "Error",
+      "allowGuarded": true
+    },
     "dynamic_where_empty": {
       "exclude": [],
       "severity": "Error",
