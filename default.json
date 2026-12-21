@@ -1641,6 +1641,12 @@
       "cannotFail": true,
       "assertStatement": true
     },
+    "unit_test_side_effects": {
+      "exclude": [],
+      "severity": "Warning",
+      "submitAndRfc": true,
+      "onlyRiskLevelHarmless": false
+    },
     "unknown_types": {
       "exclude": [],
       "severity": "Error"
