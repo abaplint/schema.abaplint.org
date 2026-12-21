@@ -5912,7 +5912,7 @@
                   "type": "boolean"
                 }
               ],
-              "description": "Checks for unsecure FAE\nTags: Experimental, Performance\nhttps://rules.abaplint.org/unsecure_fae"
+              "description": "Checks for FOR ALL ENTRIES with a driver table that may be empty\nTags: Experimental, Performance\nhttps://rules.abaplint.org/unsecure_fae"
             },
             "unused_ddic": {
               "anyOf": [
@@ -8772,7 +8772,7 @@
                   "type": "boolean"
                 }
               ],
-              "description": "Checks for unsecure FAE\nTags: Experimental, Performance\nhttps://rules.abaplint.org/unsecure_fae"
+              "description": "Checks for FOR ALL ENTRIES with a driver table that may be empty\nTags: Experimental, Performance\nhttps://rules.abaplint.org/unsecure_fae"
             },
             "unused_ddic": {
               "anyOf": [
