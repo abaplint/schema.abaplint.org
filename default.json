@@ -1603,6 +1603,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "sy_tabix_overwritten_in_loop": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "tabl_enhancement_category": {
       "exclude": [],
       "severity": "Error"
