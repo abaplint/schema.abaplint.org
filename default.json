@@ -1611,6 +1611,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "table_expression_after_split": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "tables_declared_locally": {
       "exclude": [],
       "severity": "Error"
