@@ -1323,7 +1323,13 @@
     },
     "prefer_abap_bool": {
       "exclude": [],
-      "severity": "Error"
+      "severity": "Error",
+      "types": [
+        "XFELD",
+        "SAP_BOOL",
+        "BOOLE_D",
+        "FLAG"
+      ]
     },
     "prefer_abap_bool_values": {
       "exclude": [],
