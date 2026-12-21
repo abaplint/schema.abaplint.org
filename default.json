@@ -1012,7 +1012,8 @@
     },
     "literal_exceeds_target": {
       "exclude": [],
-      "severity": "Error"
+      "severity": "Error",
+      "variables": false
     },
     "local_class_naming": {
       "exclude": [],
