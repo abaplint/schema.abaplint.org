@@ -497,6 +497,10 @@
       "when": true,
       "catch": false
     },
+    "exception_cause_inlined": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "exit_or_check": {
       "exclude": [],
       "severity": "Error",
