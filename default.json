@@ -959,6 +959,11 @@
       "exclude": [],
       "severity": "Error"
     },
+    "integer_division_rounds": {
+      "exclude": [],
+      "severity": "Error",
+      "allIntegerDivisions": false
+    },
     "intf_referencing_clas": {
       "exclude": [],
       "severity": "Error",
