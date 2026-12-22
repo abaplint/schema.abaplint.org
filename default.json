@@ -1620,6 +1620,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "timestampl_to_timestamp": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "try_cast_empty_catch": {
       "exclude": [],
       "severity": "Error"
