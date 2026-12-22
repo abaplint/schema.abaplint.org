@@ -1667,7 +1667,8 @@
       "exclude": [],
       "severity": "Warning",
       "cannotFail": true,
-      "assertStatement": true
+      "assertStatement": true,
+      "missingAssertion": false
     },
     "unit_test_side_effects": {
       "exclude": [],
