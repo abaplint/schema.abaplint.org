@@ -1633,6 +1633,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "tran_consistency": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "try_cast_empty_catch": {
       "exclude": [],
       "severity": "Error"
