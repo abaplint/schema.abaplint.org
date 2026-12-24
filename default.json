@@ -1477,6 +1477,12 @@
       "ignoreExceptions": false,
       "ignoreWorkflow": true
     },
+    "returning_not_assigned": {
+      "exclude": [],
+      "severity": "Error",
+      "neverAssigned": true,
+      "missingBranch": true
+    },
     "rfc_error_handling": {
       "exclude": [],
       "severity": "Error",
