@@ -1449,6 +1449,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "rap_forbidden_statement": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "reduce_procedural_code": {
       "exclude": [],
       "severity": "Error",
