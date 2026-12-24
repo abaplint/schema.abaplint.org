@@ -1371,6 +1371,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "prefer_is_bound": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "prefer_is_not": {
       "exclude": [],
       "severity": "Error"
