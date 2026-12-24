@@ -37,6 +37,11 @@
       "exclude": [],
       "severity": "Error"
     },
+    "abap_language_version": {
+      "exclude": [],
+      "severity": "Error",
+      "reportStandard": false
+    },
     "abapdoc": {
       "exclude": [],
       "severity": "Error",
