@@ -183,6 +183,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "cds_max_one_column_per_line": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "cds_naming": {
       "exclude": [],
       "severity": "Error",
