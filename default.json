@@ -1511,6 +1511,10 @@
       "severity": "Error",
       "allowPseudo": true
     },
+    "selection_screen_empty_block": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "selection_screen_naming": {
       "exclude": [],
       "severity": "Error",
