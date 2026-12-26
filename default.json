@@ -1615,6 +1615,10 @@
       "exclude": [],
       "severity": "Warning"
     },
+    "super_constructor_without_superclass": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "superclass_final": {
       "exclude": [],
       "severity": "Error"
