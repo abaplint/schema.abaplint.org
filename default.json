@@ -1709,7 +1709,8 @@
       "cannotFail": true,
       "assertStatement": true,
       "missingAssertion": false,
-      "missingFail": false
+      "missingFail": false,
+      "booleanEquals": true
     },
     "unit_test_side_effects": {
       "exclude": [],
