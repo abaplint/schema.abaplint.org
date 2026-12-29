@@ -355,6 +355,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "create_object_redundant_type": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "cyclic_oo": {
       "exclude": [],
       "severity": "Error",
