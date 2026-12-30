@@ -244,7 +244,9 @@
       "exclude": [],
       "severity": "Error",
       "allowEndOfLine": false,
-      "maxIssuesPerFile": 10
+      "maxIssuesPerFile": 10,
+      "forbiddenPatterns": [],
+      "requireSpaceAfterQuote": false
     },
     "check_ddic": {
       "exclude": [],
