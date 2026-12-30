@@ -252,6 +252,12 @@
       "exclude": [],
       "severity": "Error"
     },
+    "check_error_parameter": {
+      "exclude": [],
+      "severity": "Error",
+      "parameterName": "",
+      "parameterType": ""
+    },
     "check_include": {
       "exclude": [],
       "severity": "Error",
