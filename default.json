@@ -143,6 +143,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "block_indentation": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "boolean_flag_via_if": {
       "exclude": [],
       "severity": "Error"
