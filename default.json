@@ -412,6 +412,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "double_colon": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "double_space": {
       "exclude": [],
       "severity": "Error",
