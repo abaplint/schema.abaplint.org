@@ -948,6 +948,9 @@
       "severity": "Error",
       "assignments": false,
       "valueComponents": false,
+      "parameters": false,
+      "comparisons": false,
+      "calculations": false,
       "allowLossless": false
     },
     "implicit_start_of_selection": {
