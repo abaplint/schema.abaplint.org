@@ -937,6 +937,13 @@
       "exclude": [],
       "severity": "Error"
     },
+    "implicit_conversion": {
+      "exclude": [],
+      "severity": "Error",
+      "assignments": false,
+      "valueComponents": false,
+      "allowLossless": false
+    },
     "implicit_start_of_selection": {
       "exclude": [],
       "severity": "Error"
