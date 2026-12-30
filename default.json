@@ -1628,6 +1628,14 @@
       "severity": "Error",
       "allowInTestclassIncludes": false
     },
+    "static_component_prefix": {
+      "exclude": [],
+      "severity": "Error",
+      "attributes": false,
+      "constants": false,
+      "methods": false,
+      "types": false
+    },
     "strict_sql": {
       "exclude": [],
       "severity": "Error"
