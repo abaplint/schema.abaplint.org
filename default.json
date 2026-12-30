@@ -1084,6 +1084,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "max_one_method_output_parameter": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "max_one_method_parameter_per_line": {
       "exclude": [],
       "severity": "Error"
