@@ -1214,6 +1214,12 @@
       "exportImport": true,
       "assignOldVariantCloud": true
     },
+    "no_exceptions": {
+      "exclude": [],
+      "severity": "Error",
+      "enabled": false,
+      "allowRaisingIn": []
+    },
     "no_exclamation_escape": {
       "exclude": [],
       "severity": "Error"
