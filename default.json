@@ -1892,6 +1892,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "value_duplicate_key": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "when_others_last": {
       "exclude": [],
       "severity": "Error"
