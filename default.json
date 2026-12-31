@@ -340,6 +340,15 @@
       "severity": "Error",
       "allowIncludeInFugr": true
     },
+    "complete_structure_conversion": {
+      "exclude": [],
+      "severity": "Error",
+      "byPosition": true,
+      "byName": false,
+      "differentTypes": false,
+      "completeValues": false,
+      "allowEntityMapping": false
+    },
     "constant_classes": {
       "exclude": [],
       "severity": "Error",
