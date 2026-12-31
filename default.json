@@ -481,6 +481,10 @@
         "^(cl|cx|if)_aic_"
       ]
     },
+    "dynamic_call_parameter_type": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "dynamic_name_exists": {
       "exclude": [],
       "severity": "Error",
