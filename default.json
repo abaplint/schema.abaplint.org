@@ -446,6 +446,7 @@
         "EXPORTING",
         "OTHERS"
       ],
+      "stringTemplates": false,
       "startParen": true,
       "endParen": true,
       "afterColon": true
