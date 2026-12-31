@@ -1263,6 +1263,14 @@
       "exclude": [],
       "severity": "Error"
     },
+    "no_nested": {
+      "exclude": [],
+      "severity": "Error",
+      "enabled": false,
+      "expressions": true,
+      "declarations": true,
+      "allowSimpleCalls": false
+    },
     "no_prefixes": {
       "exclude": [],
       "severity": "Error",
