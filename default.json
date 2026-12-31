@@ -145,7 +145,8 @@
     },
     "block_indentation": {
       "exclude": [],
-      "severity": "Error"
+      "severity": "Error",
+      "fullFormat": false
     },
     "boolean_flag_via_if": {
       "exclude": [],
