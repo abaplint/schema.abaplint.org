@@ -326,7 +326,8 @@
     "clear_exporting_parameters": {
       "exclude": [],
       "severity": "Error",
-      "skipNames": []
+      "skipNames": [],
+      "allPaths": false
     },
     "cloud_types": {
       "exclude": [],
