@@ -1280,7 +1280,8 @@
       "enabled": false,
       "expressions": true,
       "declarations": true,
-      "allowSimpleCalls": false
+      "allowSimpleCalls": false,
+      "allowSimpleConstructors": false
     },
     "no_prefixes": {
       "exclude": [],
