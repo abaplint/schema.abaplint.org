@@ -231,6 +231,11 @@
       "severity": "Error",
       "skipNames": []
     },
+    "changing_passed_twice": {
+      "exclude": [],
+      "severity": "Error",
+      "reportPossible": false
+    },
     "changing_sorted_line": {
       "exclude": [],
       "severity": "Error"
