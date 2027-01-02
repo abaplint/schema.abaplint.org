@@ -1465,6 +1465,10 @@
       "exclude": [],
       "severity": "Error"
     },
+    "prefer_length_addition": {
+      "exclude": [],
+      "severity": "Error"
+    },
     "prefer_pragmas": {
       "exclude": [],
       "severity": "Error",
