@@ -1001,6 +1001,7 @@
       "globalClassSkipFirst": false,
       "ignoreGlobalClassDefinition": false,
       "ignoreGlobalInterface": false,
+      "indentComments": false,
       "maxIssuesPerFile": 10
     },
     "index_completely_contained": {
